@@ -157,12 +157,3 @@ No guaranteed returns, no "completely safe" claims, no invented financial
 facts, no annualization of unspecified return periods, and no automatic
 investment, purchase, sale, or payment execution. Lock-ins and exit
 restrictions are explained as supplied in the data.
-
-## Next Steps
-
-1. Configure a secure `AI_API_KEY` and run the guarded live evaluation; fix
-   only defects it actually demonstrates.
-2. Add a frontend test runner and browser-level UI checks.
-3. Add authoritative seed fields (e.g. descriptions, fees) only from verified
-   sources — never invent them.
-4. Consider real authentication before any non-local deployment.
