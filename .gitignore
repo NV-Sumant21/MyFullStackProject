@@ -10,6 +10,7 @@ target/
 # Node / Vue
 node_modules/
 dist/
+*.tsbuildinfo
 
 # IDE
 .idea/
@@ -22,3 +23,6 @@ dist/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Kilo tooling state
+.kilo/
